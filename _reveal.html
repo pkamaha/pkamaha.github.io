@@ -4,12 +4,31 @@
 (function () {
   if (!("IntersectionObserver" in window)) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var els = document.querySelectorAll(".focus-card, .pcard, .stat, .timeline .entry, .cta, .activity");
+  var els = document.querySelectorAll(".feature, .field, .study, .focus-card, .pcard, .stat, .timeline .entry, .cta, .activity");
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
     });
   }, { rootMargin: "0px 0px -40px 0px" });
   els.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+})();
+</script>
+<script>
+(() => {
+  const demo = document.querySelector('.demo');
+  if (!demo) return;
+  const slider = demo.querySelector('#rate');
+  const grid = demo.querySelector('.matrix');
+  const dots = Array.from({length:100}, () => grid.appendChild(document.createElement('i')));
+  function update() {
+    const n = slider.valueAsNumber;
+    dots.forEach((dot,i) => dot.classList.toggle('seen', i < n));
+    demo.querySelector('#percent').value = n + '%';
+    demo.querySelector('#counts').value = n + ' recorded · ' + (100-n) + ' missed on average';
+    slider.setAttribute('aria-valuetext', n + '%');
+  }
+  slider.addEventListener('input', update);
+  update();
+  demo.hidden = false;
 })();
 </script>

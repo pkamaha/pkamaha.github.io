@@ -1,79 +1,113 @@
 ---
+page-layout: full
 pagetitle: "Ronald Parfait Kamaha Kamaha – Epidemiology & Biostatistics"
 title-meta: "Ronald Parfait Kamaha Kamaha"
 description: "Ronald Parfait Kamaha Kamaha (Ronald P. Kamaha) is an epidemiologist and biostatistician working on maternal health, Bayesian and spatial modelling, and disease surveillance in Kenya and Cameroon."
 ---
 
-::: {.hero}
-::: {.hero-grid}
-::: {.hero-text}
-[Epidemiology · Biostatistics · Global Health]{.eyebrow}
+::: {.portfolio}
+::: {.intro}
+::: {}
+[Epidemiologist & biostatistician]{.kicker}
 
-# [Ronald Parfait]{.name-line} [Kamaha Kamaha]{.name-line} {.hero-name .unnumbered .unlisted}
+# Ronald Parfait [Kamaha Kamaha]{.surname} {.identity .unnumbered .unlisted}
 
-[I use surveillance data, Bayesian models and spatial analysis to show where disease burden is hidden and work with communities to close those gaps.]{.lede}
+[Who gets missed in public health records? I study maternal mortality, malaria exposure and disease surveillance in Kenya and Cameroon.]{.pitch}
 
-::: {.actions}
-[View research](research.qmd){.btn .btn-primary}
-[Experience](about.qmd){.btn .btn-outline-primary}
-[Get in touch](mailto:ronaldkamaha2@gmail.com){.btn .btn-outline-secondary}
+[BSc *cum laude* · USIU-Africa · Mastercard Foundation Scholar]{.degree}
+
+[Explore research  ↓](#work){.btn .btn-primary} [<i class="bi bi-envelope"></i>  Get in touch](mailto:ronaldkamaha2@gmail.com){.contact}
+:::
+::: {.portrait}
+![](images/ronald.jpg){fig-alt="Ronald Parfait Kamaha Kamaha"}
 :::
 :::
 
-::: {.hero-photo}
-![](images/ronald.jpg){fig-alt="Portrait of Ronald Parfait Kamaha Kamaha, smiling, wearing glasses and a dark jacket."}
-:::
-:::
-:::
+::: {.workhead}
+## Selected work {#work .unnumbered}
 
-## Focus areas {.section-label}
-
-::: {.focus-grid}
-::: {.focus-card}
-[<i class="bi bi-heart-pulse"></i>]{.focus-icon}
-
-### Maternal health
-
-Estimating maternal deaths that routine reporting misses, both nationally and in Nairobi's informal settlements.
-
-::: {.focus-links}
-[Maternal mortality in Kenya, 2018–2025](projects/maternal-mortality-kenya.qmd)
-[Hidden maternal deaths in Nairobi](projects/nairobi-maternal-mortality.qmd)
-:::
+[All research →](research.qmd)
 :::
 
-::: {.focus-card}
-[<i class="bi bi-geo-alt"></i>]{.focus-icon}
+::: {.feature}
+::: {}
+[Undergraduate thesis · Kenya · 2018–2025]{.kicker}
 
-### Bayesian & spatial modelling
+### Does the way we count maternal deaths change what we conclude?
 
-Hierarchical count models, interrupted time series and GIS for messy, sparse and spatially uneven health data.
+I ran the same analyses on routine reports and audited records from all 47 counties. The two sources disagreed even on whether Kenya was moving closer to its 2030 target.
 
-::: {.focus-links}
-[Conflict and malaria in Cameroon](projects/malaria-conflict-cameroon.qmd)
-[Bayesian ZINB for undercounted deaths](projects/nairobi-maternal-mortality.qmd)
+[Read the thesis summary →](projects/maternal-mortality-kenya.qmd)
+
+[Submitted · Not yet peer-reviewed]{.review}
+:::
+
+```{=html}
+<div class="process">
+<details open name="thesis"><summary>01   Reconcile the records</summary><p>I corrected entries in an outdated field and aligned reporting categories that changed in October 2020.</p></details>
+<details name="thesis"><summary>02   Test for disruption</summary><p>I used interrupted time series to test for a shift in March 2020, accounting for the later change in reporting.</p></details>
+<details name="thesis"><summary>03   Compare projections</summary><p>I used linear and ARIMA models to project each series to 2030 and compared both with the global maternal mortality target.</p></details>
+</div>
+```
+:::
+
+::: {.selection}
+::: {.study}
+<i class="bi bi-map" aria-hidden="true"></i> [In progress · Cameroon]{.kicker}
+
+### [Conflict and malaria](projects/malaria-conflict-cameroon.qmd){.stretched-link}
+
+I’m mapping how armed conflict may have changed malaria exposure between 2010 and 2024.
+:::
+
+::: {.study}
+<i class="bi bi-hospital" aria-hidden="true"></i> [Fieldwork · Kenya]{.kicker}
+
+### [Outbreak response](projects/surveillance-kenya.qmd){.stretched-link}
+
+I traced contacts during an Mpox investigation, analysed attack rates and presented the findings to the hospital team.
+:::
+
+::: {.study}
+<i class="bi bi-geo-alt" aria-hidden="true"></i> [Proposal · Nairobi]{.kicker}
+
+### [Hidden maternal deaths](projects/nairobi-maternal-mortality.qmd){.stretched-link}
+
+I propose a Bayesian model to estimate unrecorded maternal deaths across Nairobi’s 85 wards.
+:::
+
+::: {.study}
+<i class="bi bi-clipboard2-pulse" aria-hidden="true"></i> [Community health · Cameroon]{.kicker}
+
+### [Diagnostics in Batoukop](projects/batoukop-diagnostics.qmd){.stretched-link}
+
+Our team collected the first local baseline data on disease prevalence in Batoukop.
+:::
+
+:::
+
+::: {.field}
+::: {}
+![](projects/images/attachment-2026/ronald-kutrrh.jpg){fig-alt="On the wards at KUTRRH in Nairobi"}
+:::
+::: {}
+[Field notes · Nairobi]{.kicker}
+
+## From the ward to the national surveillance system
+
+At Kenyatta University Teaching, Referral and Research Hospital, I began designing a tool to track recurring inspection findings and follow-up actions. Later, at a national assessment with the Ministry of Health, KNPHI and Africa CDC, our team mapped more than a dozen surveillance platforms that were only partly connected.
+
+[Read my field report →](projects/surveillance-kenya.qmd)
 :::
 :::
 
-::: {.focus-card}
-[<i class="bi bi-activity"></i>]{.focus-icon}
+## Academic background
 
-### Surveillance & outbreaks
+I graduated *cum laude* in Epidemiology and Biostatistics from **United States International University–Africa** in Nairobi. As a Mastercard Foundation Scholar, I earned a place on the Dean’s List for eight semesters. I work in English and French.
 
-Field epidemiology with Kenya's national public health institute and a referral hospital, from case definitions to contact tracing.
+[Education and experience →](about.qmd)
 
-::: {.focus-links}
-[Field attachment: KUTRRH & KNPHI](projects/surveillance-kenya.qmd)
-[Diagnostic baseline for Batoukop](projects/batoukop-diagnostics.qmd)
-:::
-:::
-:::
-
-## About {.section-label}
-
-I am a BSc Epidemiology and Biostatistics graduate (*Cum Laude*) from **USIU-Africa** in Nairobi and a **Mastercard Foundation Scholar**. I have worked with the **Kenya National Public Health Institute** and **Kenyatta University Teaching, Referral and Research Hospital** on disease surveillance and outbreak response, including Visceral Leishmaniasis, Mpox and school-based outbreaks.
-
-My current research track focuses on what routine data misses: unrecorded maternal deaths in Nairobi's informal settlements, the effect of armed conflict on malaria exposure in Cameroon, and gaps between routine and audited surveillance systems. I am bilingual in French and English and work across Kenya and Cameroon.
+## Community impact
 
 ::: {.stats}
 ::: {.stat}
@@ -94,9 +128,13 @@ My current research track focuses on what routine data misses: unrecorded matern
 :::
 :::
 
+[Leadership and volunteering →](leadership.qmd)
+
 ::: {.cta}
 ### Open to research collaborations and graduate opportunities
 
 [Email me](mailto:ronaldkamaha2@gmail.com){.btn .btn-primary}
-[See my experience](about.qmd){.btn .btn-outline-primary}
+[Download CV (PDF)](Ronald-Kamaha-CV.pdf){download="Ronald-Kamaha-CV.pdf" .btn .btn-outline-primary}
+:::
+
 :::

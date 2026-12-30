@@ -71,6 +71,19 @@ The core idea is to separate two processes that together produce the number we s
 - **Output:** posterior estimates with **95% credible intervals** of the true number of maternal deaths in each of Nairobi's 85 wards, mapped as a "shadow mortality" burden.
 - **Tools:** fitted in **R-INLA**, which is fast and well suited to spatial disease mapping.
 
+```{=html}
+<div class="demo" hidden>
+<span class="kicker">Interactive example · Hypothetical data</span>
+<h3>How many deaths reach the register?</h3>
+<p>Suppose 100 maternal deaths occurred. Change the probability of detection to see how the expected count changes.</p>
+<label for="rate">Detection probability</label> <output for="rate" id="percent"></output>
+<input id="rate" type="range" min="0" max="100" value="65">
+<div class="matrix" aria-hidden="true"></div>
+<output for="rate" id="counts"></output>
+<small>This illustrates detection alone. It uses no Nairobi observations or model estimates.</small>
+</div>
+```
+
 ## Data sources
 
 | Source | What it provides |

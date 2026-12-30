@@ -23,6 +23,9 @@ website:
       - href: activities.qmd
         text: Activities
     right:
+      - text: "CV ↗"
+        href: Ronald-Kamaha-CV.pdf
+        aria-label: "Open CV (PDF)"
       - icon: linkedin
         href: https://www.linkedin.com/in/ronald-p-kamaha-b41223229/
         aria-label: LinkedIn
